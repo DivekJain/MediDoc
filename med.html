@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medicine page</title>
+    <link rel="stylesheet" type="text/css" href="med.css">
+    <link href="https://fonts.googleapis.com/css2?family=Andika&display=swap" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+    <header class="header">
+        <a href="#" class="logo">
+            <img src="Images/logo.png">
+        </a>
+        <nav class="headbar">
+            <a href="index.html">Home</a>
+            <a href="doc.html">Doctor</a>
+            <a href="med.html">Medicine</a>
+            <a href="#contract">Contact</a>
+        </nav>
+        <div class="menubtn">
+            <a href="helpline.html"><button>Helpline</button></a> 
+        </div>
+        <div class="icon">
+            <div class="fa fa-search" id="search-btn"></div>
+            <div class="fa fa-shopping-cart" id="cart-btn"></div>
+            <div class="fa fa-upload" id="up-btn"></div>
+        </div>
+        <form class="search-form">
+            <input type="search" id="search-box" placeholder="Type Somethine...">
+            <label for="search-box" class="fa fa-search"></label>
+        </form>
+        <div class="shopping-cart">
+            <div class="box">
+                <img src="Images/m10.png">
+                <i class="fa fa-trash"></i>
+                <div class="content">
+                    <h3>Immunity Tablet 60's</h3>
+                    <span class="peice">$5.99</span>
+                </div>
+            </div>
+            <div class="box">
+                <img src="Images/m2.png">
+                <i class="fa fa-trash"></i>
+                <div class="content">
+                    <h3>Suncream</h3>
+                    <span class="peice">$6.99</span>
+                </div>
+            </div>
+            <div class="box">
+                <img src="Images/m4.png">
+                <i class="fa fa-trash"></i>
+                <div class="content">
+                    <h3>Moisturizer Cream</h3>
+                    <span class="peice">$9.99</span>
+                </div>
+            </div>
+        </div>
+        <div class="upload-from">
+            <input class="default-btn" type="file" hidden>
+            <div class="btn">
+                <button onclick="active()" class="custom-btn">Upload Prescription</button>
+            </div>
+            <div class="file-name">No file Chosen</div>
+        </div>
+    </header>
+    <section class="top" id="top">
+        <div class="container">
+            <h1 class="heading">WELLNESS</h1><hr>
+        </div>
+        <div class="box-container">
+            <dev class="box">
+                <div class="slide-img">
+                    <img src="Images/m7.png">
+                    <div class="overlay">
+                        <p>It is a one of its kind hygine product that kills 99.99% germs.
+                            It also keeps your hand sift and moiturizer</p>
+                        <a href="#" class="learn-btn">Learn More</a>
+                    </div>
+                </div>
+                <div class="starts">
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star-half"></i>
+                </div>
+                <div class="detail-box">
+                    <div class="type">
+                        <a href="#">Hand Sanitizer 500ml</a>
+                        <span>new arrival</span>
+                    </div>
+                    <a href="#" class="price">$20</a>
+                </div>
+            </dev>
+        </div>
+        <a href="#" class="my-button" title="b-title">Order Now</a>
+        <a href="#" class="my-button" title="b-title">Add to card</a>
+    </section>
+
+</body>
+</html>

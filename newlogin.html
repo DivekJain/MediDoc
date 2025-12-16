@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login and Sign Up Page</title>
+    <link rel="stylesheet" href="newlogin.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+</head>
+<body>
+    <!-- Navbar -->
+    <header class="header">
+        <a href="#" class="logo">
+            <img src="Images/logo.png">
+        </a>
+        <nav class="headbar">
+            <a href="index.html">Home</a>
+            <a href="doc.html">Doctors</a>
+            <a href="med.html">Medicine</a>
+            <a href="#Contact">Contact</a>
+        </nav>
+        <div class="menubtn">
+            <button>Helpline</button>
+        </div>
+    </header>
+
+    <!-- Login and Sign Up Section -->
+    <div class="container">
+
+        <div class="form sign-up-container">
+            <form action="http://localhost:3000/register" method="POST">
+                <h1 style="margin-bottom: 20px;">Create An Account</h1>
+
+                <div class="social-container">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-google"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+
+                <span style="margin: 10px 0; display: block;">or use your email for registration</span>
+
+                <div class="input-field">
+                    <i class="fa fa-user"></i>
+                    <input type="text" name="username" placeholder="Username" required>
+                </div>
+                <div class="input-field">
+                    <i class="fa fa-envelope"></i>
+                    <input type="email" name="email" placeholder="Email" required>
+                </div>
+                <div class="input-field">
+                    <i class="fa fa-lock"></i>
+                    <input type="password" name="password" placeholder="Password" required>
+                </div>
+
+                <button type="submit" name="signup" style="background-color: #4CAF50; color: white; padding: 10px; border: none; border-radius: 5px; cursor: pointer; width: 100%;">Sign Up</button>
+
+            </form>
+        </div>
+
+        <div class="form sign-in-container">
+            <form action="http://localhost:3000/login" method="POST">
+                
+                <h1 style="margin-bottom: 20px;">Login</h1>
+
+                <div class="social-container">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-google"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+
+                <span style="margin: 10px 0; display: block;">or use your account</span>
+
+                <div class="input-field">
+                    <i class="fa fa-user"></i>
+                    <input type="text" name="username" placeholder="Username" required>
+                </div>
+                <div class="input-field">
+                    <i class="fa fa-lock"></i>
+                    <input type="password" name="password" placeholder="Password" required>
+                </div>
+                <a href="#" style="color: #4CAF50;">Forgot Your Password</a>
+
+                <button type="submit" name="login" style="background-color: #4CAF50; color: white; padding: 10px; border: none; border-radius: 5px; cursor: pointer; width: 100%;">Sign In</button>
+
+            </form>
+        </div>
+    </div>
+
+    <!-- Font Awesome for social icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+    </body>
+</html>
